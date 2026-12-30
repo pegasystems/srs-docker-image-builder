@@ -4,7 +4,7 @@ ARG SRS_IMAGE_VERSION=latest
 FROM pega-docker.downloads.pega.com/platform-services/search-n-reporting-service:$SRS_IMAGE_VERSION as srsJarSource
 
 # Stage 2
-# Customization can be done in bellow stage
+# Customization can be done in the stage below
 FROM alpine@sha256:483f502c0e6aff6d80a807f25d3f88afa40439c29fdd2d21a0912e0f42db842a
 RUN apk update && apk upgrade expat --no-cache
 RUN apk add openjdk17
